@@ -1,6 +1,9 @@
 from django.db.models import Count, Q
 
-from imdb.models import Rating, Movie, Cast, Actor
+from imdb.models.actor_model import Actor
+from imdb.models.cast_model import Cast
+from imdb.models.movie_model import Movie
+from imdb.models.rating_model import Rating
 
 
 def remove_all_actors_from_given_movie(movie_object):

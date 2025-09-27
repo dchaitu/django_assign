@@ -1,4 +1,5 @@
-from imdb.models import Rating, Movie, Actor
+from imdb.models.actor_model import Actor
+from imdb.models.rating_model import Rating
 
 
 def delete_movie_rating(movie_obj):

@@ -1,4 +1,5 @@
-from imdb.models import Movie
+from imdb.models.movie_model import Movie
+
 
 # Movie 8
 

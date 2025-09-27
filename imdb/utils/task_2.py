@@ -1,5 +1,9 @@
 from datetime import date
-from imdb.models import Rating, Movie, Cast, Actor, Director
+from imdb.models.actor_model import Actor
+from imdb.models.cast_model import Cast
+from imdb.models.director_model import Director
+from imdb.models.movie_model import Movie
+from imdb.models.rating_model import Rating
 
 
 def create_actor(actor_id):

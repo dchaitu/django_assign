@@ -1,6 +1,8 @@
 from django.db.models import Q, Count, Avg
 
-from imdb.models import Actor, Movie, Cast
+from imdb.models.actor_model import Actor
+from imdb.models.cast_model import Cast
+from imdb.models.movie_model import Movie
 
 
 def get_average_box_office_collections():

@@ -1,4 +1,4 @@
-from imdb.models import Rating
+from imdb.models.rating_model import Rating
 
 
 # Task 10

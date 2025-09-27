@@ -1,11 +1,15 @@
 from django.contrib import admin
 from datetime import date,datetime
 # Register your models here.
-from imdb.models import Rating,Movie,Actor,Director,Cast
 from django.utils.translation import gettext_lazy as _
 from django.utils.html import format_html_join
 from django.utils.safestring import mark_safe
 
+from imdb.models.actor_model import Actor
+from imdb.models.cast_model import Cast
+from imdb.models.director_model import Director
+from imdb.models.movie_model import Movie
+from imdb.models.rating_model import Rating
 
 
 class RatingAdmin(admin.ModelAdmin):

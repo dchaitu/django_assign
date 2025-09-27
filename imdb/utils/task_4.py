@@ -1,5 +1,4 @@
-from imdb.models import Movie
-
+from imdb.models.movie_model import Movie
 # Task 4
 def get_movies_directed_by_director(director_obj):
     """

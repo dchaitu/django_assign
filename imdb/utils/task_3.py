@@ -1,4 +1,4 @@
-from imdb.models import Movie
+from imdb.models.movie_model import Movie
 
 # Task 3
 def get_no_of_distinct_movies_actor_acted(actor_id):
