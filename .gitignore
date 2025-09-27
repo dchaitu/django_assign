@@ -45,6 +45,7 @@ coverage.xml
 .hypothesis/
 .pytest_cache/
 static/
+.idea/
 # Translations
 *.mo
 *.pot
